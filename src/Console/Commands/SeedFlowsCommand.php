@@ -30,7 +30,7 @@ final class SeedFlowsCommand extends Command
      *
      * Do not change this after workflows have been seeded.
      */
-    private const WORKFLOW_UUID_NAMESPACE =
+    private const string WORKFLOW_UUID_NAMESPACE =
         'f58c1e13-72cb-4cf6-b87e-c607b3750701';
 
     /**
@@ -53,13 +53,13 @@ final class SeedFlowsCommand extends Command
      */
     private array $orgTeams = [];
 
-    private string $formsTable;
+    private readonly string $formsTable;
 
-    private string $workflowsTable;
+    private readonly string $workflowsTable;
 
-    private string $workflowVersionsTable;
+    private readonly string $workflowVersionsTable;
 
-    private string $workflowTriggersTable;
+    private readonly string $workflowTriggersTable;
 
     public function __construct(
         private readonly Filesystem $filesystem,
